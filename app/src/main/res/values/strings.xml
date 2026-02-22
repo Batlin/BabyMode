@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Baby Mode</string>∫
+    <string name="accessibility_service_description">Permite bloquear la pantalla para evitar toques accidentales (¡ideal para tu bebé!)</string>
+</resources>
